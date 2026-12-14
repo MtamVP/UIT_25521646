@@ -1,3 +1,2 @@
 # UIT_25521646
-My Learning Journey!
-This repo including objects that i've learned in UIT
+My Learning Journey! This repo includes the subjects I've learned at UIT.
